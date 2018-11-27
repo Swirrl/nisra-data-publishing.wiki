@@ -10,11 +10,15 @@ This wiki contains documentation on how to use PublishMyData in the context of h
 
 [[Creating a dataset and loading data]]
 
+[[Data cube pipeline]]
+
 [[Example input - population by age and gender]]
 
-[[Codelists and components]]
+[[Components]]
 
-[[table2qb configuration file]]
+[[Codelists]]
+
+[[Table2qb configuration file]]
 
 [[Preparation steps for a new dataset]]
 
