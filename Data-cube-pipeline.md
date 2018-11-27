@@ -6,4 +6,6 @@ That file needs to follow a specific template for the pipeline to work.  Also th
 
 As an example, you can upload the [population by age and gender](https://github.com/Swirrl/nisra-data-publishing/blob/master/examples/population-by-age-and-gender/northern-ireland-by-single-year-of-age-and-gender-mid-1971-to-mid-2017.csv) file stored in this repository.  This file is associated with the [Gender](http://linked.nisra.gov.uk/resource?uri=http%3A%2F%2Flinked.nisra.gov.uk%2Fdef%2Fconcept-scheme%2Fgender) and [Single year of age](http://linked.nisra.gov.uk/resource?uri=http%3A%2F%2Flinked.nisra.gov.uk%2Fdef%2Fconcept-scheme%2Fsingle-year-of-age) vocabularies that have already been defined. (Look on the API tab of those vocabularies to see a list of all the members of the codelist).
 
+Select the file then click on `Run pipeline`. After a minute or two the summary page of your current draft should appear, showing a 'Pipeline succeeded' message. This page will link to the dataset that has just been updated.  If you follow that link, the dataset page should list the dimensions and dimension values of the dataset that has just been loaded.
+
 See [[Example input - population by age and gender]] for a detailed explanation of the required structure.
