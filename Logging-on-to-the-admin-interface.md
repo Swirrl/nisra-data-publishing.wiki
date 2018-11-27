@@ -6,4 +6,4 @@ which redirects you to a separate URL (which always makes use of https, to ensur
 
 https://pmd3-production-admin-ni.publishmydata.com/admin
 
-where you can enter your user name and password.  If you don't have an account, you need to ask a user with Manager rights to invite you (see [[Users]]).
+where you can enter your user name and password.  If you don't have an account, you need to ask a user with Manager rights to invite you (see [[User management]]).
