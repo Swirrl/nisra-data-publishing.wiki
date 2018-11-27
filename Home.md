@@ -6,6 +6,8 @@ This wiki contains documentation on how to use PublishMyData in the context of h
 
 [[Logging on to the admin interface]]
 
+[[Working with drafts]]
+
 [[Creating a dataset and loading data]]
 
 [[Example input - population by age and gender]]
