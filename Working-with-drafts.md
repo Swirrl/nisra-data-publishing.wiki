@@ -10,4 +10,8 @@ On the New Draft page there is a form where you are prompted to enter a title an
 
 Click `Create` and you are ready to start editing data. On the page for a draft you get the option to rename it or discard it.  Later, once some changes have been made inside this draft, you also see a list of the things that have been edited.
 
+Only one user can make changes to a draft at any one time.  
+
 Once you have completed your edits (as described elsewhere in these guides), if you have _Publisher_ rights, then you can click the `Publish` button.  This applies all changes to the live site. While this is happening, you will see a 'Working...' message and while this is up, you can't make any other edits to this or other drafts. If the dataset or datasets that have been changed are large this can take a long time: minutes or even an hour or two for extremely large datasets.  (A small addition to a big dataset will still take a long time to publish).
+
+You can also transfer your draft to someone else for them to review it or to make further changes.  Click on the `Submit draft...` menu item and select where you want to send it.  You can either make it available for all users within a particular category, eg all Publishers (then any of them can subsequently _claim_ it and make further changes), or you can submit it to an individual, by clicking on the `User` radio button and picking their email address from the list.
