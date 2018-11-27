@@ -5,3 +5,5 @@ In the top section of the page, headed 'Input CSV' click where it says 'No file 
 That file needs to follow a specific template for the pipeline to work.  Also the contents of the file need to be coordinate with definition of the statistical [[Components]] and [[Codelists]], as well as the main [[Table2qb configuration]] file.  More details on those requirements follow.
 
 As an example, you can upload the file stored in this repository in FILE LINK HERE.  This file is associated with the [[Gender]](http://linked.nisra.gov.uk/resource?uri=http%3A%2F%2Flinked.nisra.gov.uk%2Fdef%2Fconcept-scheme%2Fgender) and [[Single year of age]](http://linked.nisra.gov.uk/resource?uri=http%3A%2F%2Flinked.nisra.gov.uk%2Fdef%2Fconcept-scheme%2Fsingle-year-of-age) vocabularies that have already been defined. (Look on the API tab of those vocabularies to see a list of all the members of the codelist).
+
+See [[Example input - population by age and gender]] for a detailed explanation of the required structure.
