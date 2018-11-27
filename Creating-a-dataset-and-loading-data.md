@@ -17,3 +17,5 @@ If the dataset already has some contents in it, you get an additional option:
 * `Clear dataset contents` - this empties out all the data in the dataset, but leaves the empty dataset and its metadata intact.
 
 However, the most common approach to adding data to a dataset is using the Pipelines tab.  At present there is only a single pipeline configured for linked.nisra.gov.uk, which is the table2qb pipeline to create a _statistical data cube_ dataset.  This is described further in [[Data cube pipeline]].
+
+Note that the dataset page in the admin system looks the same as it will appear to external users after publishing it (except that external users don't see the Edit or Pipeline tabs).  
