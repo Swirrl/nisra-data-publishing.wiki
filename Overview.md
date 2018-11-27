@@ -1,0 +1,3 @@
+http://linked.nisra.gov.uk is powered by Swirrl's PublishMyData software.  The guidance pages here describe how to use this in the context of the NISRA collection of data, concentrating on the process of data creation and management.
+
+The data loading process is based around a process of uploading CSV files that conform to a particular template.  The process for transforming the input CSV files into a Linked Data representation held makes use of an open source tool called table2qb.  Additional information is available in the [table2qb Github repository](https://github.com/swirrl/table2qb) but the documentation here is largely self-contained.
