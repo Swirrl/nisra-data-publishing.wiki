@@ -32,5 +32,5 @@ To create a codelist in PublishMyData, follow these steps:
 
 When ready, you can publish the draft as described elsewhere.
 
-...relation to the configuration file...
+See [[Table2qb configuration file]] for an explanation of how this relates to the contents of the main data input file.
  
