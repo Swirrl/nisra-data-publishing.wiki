@@ -1,5 +1,3 @@
-IN PROGRESS...
-
 A single _Components_ file is used to describe the set of dimensions, measures and attributes used across the whole collection of datasets.
 
 We use _component_ as a generic term in the RDF data cube model, to cover the different kinds of properties used to define a statistical observation: namely _dimensions_, _measures_ and _attributes_.
