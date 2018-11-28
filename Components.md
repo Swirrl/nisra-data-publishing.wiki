@@ -41,4 +41,4 @@ Our recommended process is to maintain a single components CSV file offline. Whe
 When ready, you can publish the draft as described elsewhere.
 
 
-Explain relation to the table2qb config file
+See [[Table2qb configuration file]] for an explanation of how this relates to the contents of the main data input file.
