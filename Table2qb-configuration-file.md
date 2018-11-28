@@ -9,7 +9,7 @@ The table2qb pipeline is configured with a CSV file (e.g. `columns.csv`) describ
 This CSV file should have the following columns:
 
 - `title` - a human readable title for a component, that is used as a column header in the observations input file. Each row of the configuration file (and hence each column of an observations file) must have a different title.
-- `name` - a machine-readable identifier used in uri templates. Each row of the configuration file (and hence each column of an observations file) must have a different title.
+- `name` - a machine-readable identifier used in uri templates. Each row of the configuration file must have a different value for `name`
 - `component_attachment` - how the component defined by this row of the configuration file should be attached to the Data Structure Definition (i.e. one of `qb:dimension`, `qb:attribute`, `qb:measure`, or just a blank cell if the configuration file row is defining the value of the observation).
 - `property_template` - the predicate used to attach the (cell) values to the observations.  This can either be a full URI, or it can be a URI template, where the `name` of any item in the configuration file can be inserted inside {} to indicate which column of the pipeline input file should be used to provide a value.
 - `value_template` - the URI template applied to the cell values. The argument inside the {} should match the corresponding value of the `name` column.
