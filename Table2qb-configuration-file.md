@@ -4,7 +4,7 @@ The settings in this file tell the system how to convert entries in the table2qb
 
 Currently, changes in this file must be deployed by Swirrl on behalf of NISRA.  (This is a quick and simple process but requires direct access to the server).  A 'self-service' approach to editing the file is in preparation.
 
-The table2qb pipeline is configured with a CSV file (e.g. `columns.csv`) describing the components it can expect to find in the observation data file. The location of this file is specified with the `--column-config` parameter.
+(If running table2qb from the command line, the location of this file is specified with the `--column-config` parameter, but in the case of PublishMyData, the file is stored on the server).
 
 This CSV file should have the following columns:
 
