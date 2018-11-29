@@ -14,6 +14,6 @@ The steps to follow for a new dataset are:
 
 ### Dimension values
 
-* geography codes
-* time periods
-* other codelists
+* geography codes: linked.nisra.gov.uk currently has definitions for Northern Ireland itself, local government districts, census output areas, super output areas and small areas.  If a dataset needs to refer to other geographical areas, then these should be added to the system. Swirrl can assist with that.
+* time periods: at present, only calendar years from 1971 to 2018 are stored in the system.  If other time intervals are referred to in the dataset, then they should be defined.  Again Swirrl can assist and/or provide tools for the NISRA team to manage this themselves.
+* other codelists: for any other dimension, if a suitable codelist is not already in the system, then you need to create one (or extend an existing one) as described in [[Codelists]].  The objective is that, where they are applicable, existing codelists should be re-used in new datasets.
